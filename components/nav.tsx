@@ -59,7 +59,7 @@ export function Nav() {
           <a href="#capabilities" className="hover-underline">Capabilities</a>
           <a href="#process" className="hover-underline">Process</a>
           <a href="#work" className="hover-underline">Work</a>
-          <a href="#team" className="hover-underline">Studio</a>
+          {/* <a href="#team" className="hover-underline">Studio</a> */}
           <a href="#contact" className="btn btn-primary" style={{ marginLeft: 10 }}>
             Book a call
             <ArrowUpRight />
