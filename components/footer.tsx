@@ -32,9 +32,9 @@ export function Footer() {
             </p>
           </div>
           {[
-            { h: "Capabilities", l: ["SaaS / MVP", "ERP", "API & Backend", "AI & Automation"] },
-            { h: "Studio", l: ["Team", "Work", "Writing", "Careers"] },
-            { h: "Contact", l: ["Book a call", "hello@techdex.co", "RSS"] },
+            { h: "Capabilities", l: [{key: "SaaS / MVP", link: "#capabilities"}, {key: "ERP", link: "#capabilities"}, {key: "API & Backend", link: "#capabilities"}, {key: "AI & Automation", link: "#capabilities"}] },
+            { h: "Studio", l: [{key: "Work", link: "#work"}] },
+            { h: "Contact", l: [{key: "Book a call", link: "#contact"}, {key: "hello@techdexllc.com", link: "mailto:hello@techdexllc.com"}] },
           ].map((col, i) => (
             <div key={i}>
               <div className="mono" style={{ marginBottom: 16 }}>
@@ -50,12 +50,12 @@ export function Footer() {
               >
                 {col.l.map((l, j) => (
                   <a
-                    href="#"
+                    href={l.link}
                     key={j}
                     className="hover-underline"
                     style={{ color: "var(--ink-2)" }}
                   >
-                    {l}
+                    {l.key}
                   </a>
                 ))}
               </div>

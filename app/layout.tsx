@@ -76,7 +76,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      data-palette="paper"
+      data-palette="obsidian"
       data-bg="aurora"
       data-type="warm"
       className={fontClasses}

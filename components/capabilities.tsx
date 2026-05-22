@@ -115,6 +115,7 @@ function CapabilityCard({
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
       style={baseCard}
+      id="#capabilities"
     >
       <div
         style={{

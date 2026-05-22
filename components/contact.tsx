@@ -80,11 +80,11 @@ export function Contact() {
               <div style={{ display: "flex", gap: 16 }}>
                 <span className="mono" style={{ width: 80 }}>EMAIL</span>
                 <a
-                  href="mailto:hello@techdex.co"
+                  href="mailto:hello@techdexllc.com"
                   className="hover-underline"
                   style={{ color: "var(--ink)" }}
                 >
-                  hello@techdex.co
+                  hello@techdexllc.com
                 </a>
               </div>
               <div style={{ display: "flex", gap: 16 }}>
